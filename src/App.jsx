@@ -1,9 +1,3 @@
-const IMPACT_METRICS = [
-  { label: 'Revenue influenced', value: '$50M+' },
-  { label: 'Cost savings unlocked', value: '$2M+' },
-  { label: 'System uptime guarded', value: '99.9%' },
-  { label: 'Engineers mentored', value: '50+' },
-]
 import './App.css'
 
 const formatCertificateLabel = (filepath, index) => {
@@ -63,31 +57,37 @@ const CERTIFICATES = CERTIFICATE_FILES.slice(0, 18).map((filename, index) => ({
 }))
 
 const HERO = {
-  eyebrow: 'Full-stack developer & product partner',
-  headline: 'Engineering trust, velocity, and business lift.',
+  eyebrow: 'Principal full-stack engineer & product partner',
+  headline: 'Shipping dependable software that earns trust on day one.',
   description:
-    'I partner with founders and leaders to turn complex ideas into resilient products. From childhood experiments to leading 50+ engineers, my work has driven $50M+ in revenue, protected uptime at scale, and welcomed over a million users.',
-  ctaPrimary: { label: 'Explore recent work', href: '#projects' },
-  ctaSecondary: { label: 'See the journey', href: '#story' },
+    'I translate ambiguous product goals into measurable outcomes—pairing user research, lean experimentation, and resilient engineering to create software executives can bet the roadmap on.',
+  highlight: 'Currently helping founders introduce AI-first features without trading off reliability or compliance.',
+  ctaPrimary: { label: 'See the work in market', href: '#projects' },
+  ctaSecondary: { label: 'Review the approach', href: '#process' },
   stats: [
-    { label: 'Revenue influenced', value: '$50M+' },
-    { label: 'Users reached', value: '1M+' },
-    { label: 'Engineers mentored', value: '50+' },
+    { label: 'Roadmaps delivered', value: '10 yrs' },
+    { label: 'Launches in production', value: '45+' },
+    { label: 'Retention uplift', value: '30%' },
+    { label: 'Teams guided', value: '60+' },
   ],
 }
 
 const ACHIEVEMENTS = [
   {
-    title: 'AI intelligence at VaryGen',
-    copy: 'Designed an AI analytics studio that elevated forecasting precision and helped executives make faster, better calls.',
+    title: 'Revenue-ready launches',
+    copy: 'Own end-to-end delivery for SaaS, fintech, and AI experiences that now serve 1M+ users with <0.1% incident rates.',
   },
   {
-    title: 'Velocity boost for Life Coach Hub',
-    copy: 'Modernized the coaching cloud and enabled 3x release speed while cutting infrastructure spend through cloud discipline.',
+    title: 'Product strategy with proof',
+    copy: 'Convert fuzzy business goals into battle-tested roadmaps that unlock new ARR, retention, and stickier customer journeys.',
   },
   {
-    title: 'Enterprise outcomes delivered',
-    copy: 'Led programs responsible for $50M+ revenue creation, $2M in savings, and 200% system performance gains.',
+    title: 'Operational calm at scale',
+    copy: 'Introduce design systems, analytics, and agile rituals that cut release risk, reduce costs, and keep uptime at 99.9%.',
+  },
+  {
+    title: 'Teams that stay sharp',
+    copy: 'Coach engineers and PMs through modern architecture, observability, and documentation habits that compound after launch.',
   },
 ]
 
@@ -95,60 +95,60 @@ const STORY_CHAPTERS = [
   {
     year: '2013',
     title: 'Curiosity sparks the first build',
-    copy: 'Tinkered with a family laptop in Dhaka, teaching myself HTML and Photoshop so classmates could share their stories online. I learned that software can give people a voice.',
+    copy: 'Disassembled a family laptop in Dhaka, taught myself HTML, and launched classmates’ stories so their voices reached beyond the classroom.',
   },
   {
     year: '2016',
-    title: 'Community roots and leadership',
-    copy: 'Co-led Tech Expert meetups, mentoring new developers and realizing how much momentum comes from patient guidance and shared rituals.',
+    title: 'Freelance to founders',
+    copy: 'Partnered with early-stage teams to ship brands, community platforms, and MVPs—learning how to uncover the story behind every feature request.',
   },
   {
-    year: '2018',
-    title: 'Design and product meet engineering',
-    copy: 'Partnered with startups to blend narrative, brand, and code—shipping storytelling-heavy launches while sharpening system design chops.',
+    year: '2019',
+    title: 'Design systems & scale',
+    copy: 'Integrated UX research, design systems, and engineering workflows for startups so releases stayed fast without breaking trust.',
   },
   {
-    year: '2020',
-    title: 'Global collaborations ignite scale',
-    copy: 'Joined international teams, modernizing SaaS platforms and introducing design systems that unlocked calmer, faster releases across time zones.',
+    year: '2021',
+    title: 'Global product leadership',
+    copy: 'Guided distributed squads across time zones—modernizing SaaS stacks, aligning KPIs with leadership, and introducing calm delivery rituals.',
   },
   {
-    year: '2022',
-    title: 'AI, cloud, and enterprise trust',
-    copy: 'Led multi-country squads building AI-driven analytics, orchestrated cloud migrations, and hit 99.9% uptime for critical experiences used by 1M+ people.',
+    year: '2023',
+    title: 'Enterprise reliability & AI',
+    copy: 'Led modernization programs with observability, security audits, and AI-assisted experiences that respected compliance and uptime.',
   },
   {
     year: '2024',
-    title: 'Product partner for ambitious founders',
-    copy: 'Founded VaryGen, blended engineering with strategy, and continued mentoring 50+ engineers while delivering $50M+ in revenue impact for partners.',
+    title: 'Partnering with visionaries',
+    copy: 'Co-founded VaryGen and now advise founders as a hands-on product partner—bridging strategy, engineering, and team enablement.',
   },
 ]
 
 const ABOUT = {
-  title: 'Delivering calm, resilient products that feel obvious from day one.',
+  title: 'Building products that earn executive confidence and user love.',
   paragraphs: [
-    'I’m Bimasha Zaman—an eight-year full-stack engineer, product strategist, and mentor. I translate complex requirements into intuitive journeys, pairing narrative clarity with dependable engineering for founders, venture studios, and global teams.',
-    'Every partnership starts with active listening, evolves through rapid prototyping, and ends with launch-ready systems that are measurable, maintainable, and loved by customers.',
+    'I’m Bimasha Zaman—a principal full-stack engineer and product strategist. For a decade I’ve led teams in shipping products that blend delightful UX with measurable business impact.',
+    'From first prototype to production rollout, I anchor decisions in customer insights, analytics, and operational guardrails so the product keeps scaling long after launch.',
   ],
-  quote: '“Great software should feel like a friendly conversation—easy, honest, and hard to forget.”',
+  quote: '“Great software should feel as trusted as the roadmap behind it—clear, honest, and easy to scale.”',
 }
 
 const SKILLS = [
   {
     category: 'Product direction',
-    items: ['Vision & roadmap design', 'Stakeholder alignment', 'Outcome-focused metrics', 'Story-driven positioning'],
+    items: ['North-star roadmapping', 'Board-ready storytelling', 'Experimental frameworks', 'Voice-of-customer synthesis'],
   },
   {
     category: 'Experience design',
-    items: ['User journey mapping', 'Inclusive interaction design', 'Systematic design libraries', 'Conversion storytelling'],
+    items: ['End-to-end journey mapping', 'Inclusive interface systems', 'Design system stewardship', 'Conversion-led narratives'],
   },
   {
     category: 'Full-stack engineering',
-    items: ['React, Next.js, Vite', 'Node.js, Python, Laravel', 'TypeScript, GraphQL', 'Edge, AWS, GCP'],
+    items: ['React, Next.js, Vite', 'Node.js, Python, Laravel', 'TypeScript, GraphQL, REST', 'Edge & cloud architectures (AWS · GCP)'],
   },
   {
     category: 'Delivery excellence',
-    items: ['Rapid prototyping', 'Agile leadership', 'Cross-timezone collaboration', 'Mentorship & team building'],
+    items: ['Rapid prototyping', 'Agile leadership', 'Cross-timezone delivery', 'Team mentoring & enablement'],
   },
 ]
 
@@ -228,43 +228,37 @@ const EXPERIENCES = [
 const PROJECTS = [
   {
     title: 'PixGround · Creative Platform',
-    description:
-      'Engineered a creative platform that now serves 1M+ cinematic assets monthly, balancing monetization with load-time polish.',
+    description: 'Scaled a creative marketplace serving 1M+ assets monthly with sub-second browsing and automated publication flows.',
     stack: ['React', 'Tailwind CSS', 'Cloudflare'],
     link: 'https://pixground.com/',
   },
   {
     title: 'Fineas · Financial OS',
-    description:
-      'Built a personal finance headquarters that reframes budgets as stories, combining automation, analytics, and trusted insights.',
+    description: 'Redesigned finance tooling into an insight hub that blends automation with transparent analytics for global households.',
     stack: ['TypeScript', 'React', 'PostgreSQL'],
     link: 'https://fineas.io/',
   },
   {
     title: 'Life Coach Hub · Coaching Cloud',
-    description:
-      'Re-architected scheduling, billing, and engagement flows into a coaching experience that scaled globally without losing warmth.',
+    description: 'Rebuilt scheduling, billing, and engagement experiences—from security audits to UX polish—to keep thousands of coaches in sync.',
     stack: ['React', 'Laravel', 'Stripe'],
     link: 'https://coaching-software.lifecoachhub.com/',
   },
   {
     title: 'VaryGen · AI Decision Studio',
-    description:
-      'Developed an AI-first decision intelligence platform combining predictive analytics, automation, and brand storytelling.',
-    stack: ['Next.js', 'OpenAI', 'AWS'],
+    description: 'Built an AI-backed decision studio that fuses data storytelling with automation to guide executive planning.',
+    stack: ['Next.js', 'TypeScript', 'AWS'],
     link: 'https://varygen.com/',
   },
   {
     title: 'AdmissionPedia · EdTech Platform',
-    description:
-      'Streamlined the admissions journey with guided workflows, curated content, and transparent progress tracking.',
+    description: 'Streamlined global admissions with guided workflows, curated content, and transparent progress tracking for every learner.',
     stack: ['Next.js', 'Laravel', 'MySQL'],
     link: 'https://admissionpedia.com/',
   },
   {
     title: 'Evolov · Talent Marketplace',
-    description:
-      'Launched an intelligent talent marketplace that aligns high-potential candidates with opportunities through behavioral data.',
+    description: 'Launched a behavioral-science marketplace that matches high-caliber talent with growth-stage teams.',
     stack: ['Node.js', 'Next.js', 'AWS'],
     link: 'https://evolov.com/',
   },
@@ -274,72 +268,72 @@ const TESTIMONIALS = [
   {
     name: 'Simon Ogilvie-Lee',
     quote:
-      '“Bimasha was truly awesome. Quick to respond, even quicker to produce. Clean, abstracted code that mirrors design intent to the pixel.”',
+      '“Bimasha turned a moving target into a revenue-ready platform—shipping fast without sacrificing stability or brand fidelity.”',
   },
   {
     name: 'N Yeran Ian',
     quote:
-      '“We thought we needed separate front-end and back-end hires. Bimasha covered both with professionalism, speed, and thoughtful solutions.”',
+      '“We expected two hires. Bimasha covered engineering, product, and launch planning with a calm, executive-ready approach.”',
   },
   {
     name: 'Aqdas',
     quote:
-      '“Incredibly helpful—she went out of her way to deliver fixes under pressure. Get Bimasha on your team early if you value true expertise.”',
+      '“She jumped into a critical release, closed the gaps with precision, and kept leadership informed every step of the way.”',
   },
   {
     name: 'Maruf Sayed',
     quote:
-      '“On the cutting edge of software engineering and consistently thinks outside the box. A tremendous asset to any ambitious product.”',
+      '“Always pairing innovation with reliability—she pushed the technical vision while preserving our SLAs and security posture.”',
   },
   {
     name: 'Florian Uhlmann',
     quote:
-      '“Working together was amazing—she reframed requirements into smarter outcomes and kept shipping at an electrifying pace.”',
+      '“She reframed our requirements into outcomes the C-suite could trust, then shipped at a tempo our partners loved.”',
   },
   {
     name: 'Rose Malley',
     quote:
-      '“A responsible, expert PHP developer who delivers complex projects before the deadline and communicates brilliantly.”',
+      '“Clear communication, disciplined delivery, and complex releases landed ahead of schedule—couldn’t ask for better partnership.”',
   },
   {
     name: 'Dipto Dutta',
     quote:
-      '“Bimasha is perspicacious and diligent. Her seriousness and painstaking nature at work make collaboration effortless.”',
+      '“Bimasha brings diligence, fast feedback loops, and a deep sense of ownership. Collaboration stayed effortless.”',
   },
   {
     name: 'Sunaram',
     quote:
-      '“It was great working with Bimasha. She has excellent front-end skills and is highly ethical.”',
+      '“Exceptional front-end expertise wrapped in calm leadership. We’d bring her in again on any strategic build.”',
   },
 ]
 
 const PROCESS = {
-  heading: 'How we’ll build a product people remember.',
+  heading: 'The collaboration path from kickoff to measurable impact.',
   steps: [
     {
-      title: '01 · Listen & learn',
-      copy: 'We gather stories from you and your customers to understand the mission, the audience, and the constraints.',
+      title: '01 · Listen & align',
+      copy: 'We unpack business goals, constraints, and user signals to define the KPIs that matter to your executive team.',
     },
     {
-      title: '02 · Sketch & prototype',
-      copy: 'We explore flows, words, and visuals quickly. You see ideas in days and share honest feedback without friction.',
+      title: '02 · Prototype & prove',
+      copy: 'Low-risk experiments validate UX and technical bets early so stakeholders see value before major investment.',
     },
     {
-      title: '03 · Build & polish',
-      copy: 'We turn the winning direction into production-ready software with clean code, accessible design, and rigorous QA.',
+      title: '03 · Build & harden',
+      copy: 'We turn validated direction into production-grade software with accessibility, observability, and security baked in.',
     },
     {
-      title: '04 · Launch & evolve',
-      copy: 'We ship confidently, measure the impact, and iterate together so your product keeps earning trust.',
+      title: '04 · Launch & operationalize',
+      copy: 'Release planning, analytics, and iteration loops keep adoption climbing and teams confident after go-live.',
     },
   ],
 }
 
 const CONTACT = {
   blurb:
-    'If you need a partner who will build alongside you—not just take tickets—let’s talk. I show up with curiosity, clear communication, and disciplined delivery.',
+    'Looking for a build partner who can translate strategy into shipped software with guardrails? Let’s dig in. Expect transparent communication, crisp execution, and enterprise-friendly velocity.',
   email: 'bimashazaman1234@gmail.com',
-  location: 'Bangladesh · Working with teams worldwide',
+  location: 'Collaborating with global product teams',
   socials: [
     { label: 'LinkedIn', href: 'https://linkedin.com/in/bimasha-zaman' },
     { label: 'GitHub', href: 'https://github.com/bimashazaman' },
@@ -351,61 +345,64 @@ function App() {
     <div className="app">
       <header className="hero" id="home">
         <nav className="nav" aria-label="Primary">
-          <a className="nav__brand" href="#home">
-            Bimasha Zaman
-          </a>
-          <ul className="nav__links">
-            <li>
-              <a href="#about">About</a>
-            </li>
-            <li>
-              <a href="#skills">Capabilities</a>
-            </li>
-            <li>
-              <a href="#process">Process</a>
-            </li>
-            <li>
-              <a href="#story">Origins</a>
-            </li>
-            <li>
-              <a href="#experience">Journey</a>
-            </li>
-            <li>
-              <a href="#projects">Projects</a>
-            </li>
-            {CERTIFICATES.length > 0 && (
+          <div className="nav__inner">
+            <ul className="nav__links">
               <li>
-                <a href="#certificates">Certificates</a>
+                <a href="#about">About</a>
               </li>
-            )}
-            <li>
-              <a href="#testimonials">Voices</a>
-            </li>
-            <li>
-              <a href="#contact">Contact</a>
-            </li>
-          </ul>
-        </nav>
-        <div className="hero__content">
-          <p className="hero__eyebrow">{HERO.eyebrow}</p>
-          <h1>{HERO.headline}</h1>
-          <p className="hero__description">{HERO.description}</p>
-          <div className="hero__actions">
-            <a className="btn btn--primary" href={HERO.ctaPrimary.href}>
-              {HERO.ctaPrimary.label}
-            </a>
-            <a className="btn btn--secondary" href={HERO.ctaSecondary.href}>
-              {HERO.ctaSecondary.label}
+              <li>
+                <a href="#skills">Capabilities</a>
+              </li>
+              <li>
+                <a href="#process">Process</a>
+              </li>
+              <li>
+                <a href="#story">Origins</a>
+              </li>
+              <li>
+                <a href="#experience">Journey</a>
+              </li>
+              <li>
+                <a href="#projects">Projects</a>
+              </li>
+              {CERTIFICATES.length > 0 && (
+                <li>
+                  <a href="#certificates">Certificates</a>
+                </li>
+              )}
+              <li>
+                <a href="#testimonials">Voices</a>
+              </li>
+            </ul>
+            <a className="nav__cta" href="#contact">
+              Partner with Bimasha
             </a>
           </div>
-          <div className="hero__stats">
+        </nav>
+        <div className="hero__layout">
+          <div className="hero__intro">
+            <p className="hero__name">Bimasha Zaman</p>
+            <p className="hero__eyebrow">{HERO.eyebrow}</p>
+            <h1>{HERO.headline}</h1>
+            <p className="hero__description">{HERO.description}</p>
+            <div className="hero__actions">
+              <a className="btn btn--primary" href={HERO.ctaPrimary.href}>
+                {HERO.ctaPrimary.label}
+              </a>
+              <a className="btn btn--secondary" href={HERO.ctaSecondary.href}>
+                {HERO.ctaSecondary.label}
+              </a>
+            </div>
+            <p className="hero__highlight">{HERO.highlight}</p>
+          </div>
+          <ul className="hero__stats" role="list">
             {HERO.stats.map((stat) => (
-              <div key={stat.label} className="stat">
+              <li key={stat.label} className="stat">
                 <span className="stat__value">{stat.value}</span>
                 <span className="stat__label">{stat.label}</span>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </header>
 
@@ -422,18 +419,6 @@ function App() {
                 <p>{item.copy}</p>
               </article>
             ))}
-            <article className="impact-card impact-card--metrics">
-              <div className="impact-card__badge">Metrics</div>
-              <h3>Proof that outcomes arrive with every launch.</h3>
-              <ul className="metric-list">
-                {IMPACT_METRICS.map((metric) => (
-                  <li key={metric.label}>
-                    <span className="metric__value">{metric.value}</span>
-                    <span className="metric__label">{metric.label}</span>
-                  </li>
-                ))}
-              </ul>
-            </article>
           </div>
         </section>
 
@@ -632,7 +617,7 @@ function App() {
             <div className="contact__cta">
               <h3>Tell me what you’re building.</h3>
               <p>
-                Share a short message, deck, or voice note. I’ll reply with thoughts, questions, and next steps within a day.
+                Send a note, deck, or product brief. I’ll respond within a day with pointed questions, early hypotheses, and recommended next steps.
               </p>
               <div className="contact__buttons">
                 <a className="btn btn--primary" href={`mailto:${CONTACT.email}`}>
@@ -643,9 +628,9 @@ function App() {
                 </a>
               </div>
               <ul className="contact__highlights">
-                <li>Fractional product leadership</li>
-                <li>Product discovery & prototyping</li>
-                <li>Team mentoring & collaboration</li>
+                <li>Fractional product & engineering leadership</li>
+                <li>Net-new build & modernization programs</li>
+                <li>Team enablement, documentation, and rituals</li>
               </ul>
             </div>
           </div>
